@@ -118,9 +118,9 @@ function App() {
             </div>
           </div>
           <div className="about-visual" aria-label="Sufian Shaik profile">
+            <img className="profile-photo" src="/sufian-shaik-profile.png" alt="Sufian Shaik" />
             <div className="profile-orbit orbit-one"></div>
             <div className="profile-orbit orbit-two"></div>
-            <div className="profile-monogram">SS</div>
             <div className="profile-status">
               <span></span>
               Building at Accenture
