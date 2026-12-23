@@ -40,7 +40,7 @@ function App() {
           </h1>
 
           <p>
-            Full Stack Developer with 3+ years of experience across
+            Full Stack Developer with 4+ years of experience across
             TypeScript, Node.js, React, microservices, Azure Cloud,
             and AI-powered applications.
           </p>
@@ -66,23 +66,12 @@ function App() {
 
         <div className="hero-visual">
           <div className="visual-glow"></div>
-          <div className="code-card">
-            <div className="code-header">
-              <span></span><span></span><span></span>
-              <p>developer.js</p>
-            </div>
-            <div className="code-content">
-              <p><span className="purple">const</span> developer = {'{'}</p>
-              <p className="indent">name: <span className="green">'Sufian'</span>,</p>
-              <p className="indent">role: <span className="green">'Full Stack Developer'</span>,</p>
-              <p className="indent">stack: <span className="green">'Node.js + React'</span>,</p>
-              <p className="indent">focus: <span className="green">'AI & Microservices'</span>,</p>
-              <p className="indent">location: <span className="green">'Hyderabad, India'</span></p>
-              <p>{'}'}</p>
-              <br />
-              <p><span className="purple">function</span> <span className="blue">buildFuture</span>() {'{'}</p>
-              <p className="indent">return <span className="green">'Ideas into impact'</span></p>
-              <p>{'}'}</p>
+          <div className="portrait-stage">
+            <div className="portrait-ring"></div>
+            <img className="hero-portrait" src="/sufian-shaik-profile.png" alt="Portrait of Shaik Sufian" />
+            <div className="portrait-caption">
+              <span>FULL STACK DEVELOPER</span>
+              <strong>Shaik Sufian</strong>
             </div>
           </div>
           <div className="floating-tag">✦ Open to opportunities</div>
@@ -117,13 +106,25 @@ function App() {
               </div>
             </div>
           </div>
-          <div className="about-visual" aria-label="Sufian Shaik profile">
-            <img className="profile-photo" src="/sufian-shaik-profile.png" alt="Sufian Shaik" />
-            <div className="profile-orbit orbit-one"></div>
-            <div className="profile-orbit orbit-two"></div>
-            <div className="profile-status">
-              <span></span>
-              Building at Accenture
+          <div className="about-visual" aria-label="Developer profile code">
+            <div className="code-card">
+              <div className="code-header">
+                <span></span><span></span><span></span>
+                <p>developer.js</p>
+              </div>
+              <div className="code-content">
+                <p><span className="purple">const</span> developer = {'{'}</p>
+                <p className="indent">name: <span className="green">'Sufian'</span>,</p>
+                <p className="indent">role: <span className="green">'Full Stack Developer'</span>,</p>
+                <p className="indent">stack: <span className="green">'Node.js + React'</span>,</p>
+                <p className="indent">focus: <span className="green">'AI & Microservices'</span>,</p>
+                <p className="indent">location: <span className="green">'Hyderabad, India'</span></p>
+                <p>{'}'}</p>
+                <br />
+                <p><span className="purple">function</span> <span className="blue">buildFuture</span>() {'{'}</p>
+                <p className="indent">return <span className="green">'Ideas into impact'</span></p>
+                <p>{'}'}</p>
+              </div>
             </div>
           </div>
         </div>
@@ -191,7 +192,7 @@ function App() {
                 <h3>Senior Software Engineer</h3>
                 <p>Centific Global Technologies Inc. · Hyderabad, India</p>
               </div>
-              <span className="experience-tag">March 2025 – June 2026</span>
+              <span className="experience-tag muted-tag">March 2025 – June 2026</span>
             </div>
             <p className="project-name">AI-Powered Law Enforcement Management Platform</p>
             <ul className="experience-list">
